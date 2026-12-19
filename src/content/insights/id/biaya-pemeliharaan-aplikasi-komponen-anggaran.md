@@ -2,8 +2,8 @@
 title: "Biaya Pemeliharaan Aplikasi: Apa yang Harus Dianggarkan"
 slug: biaya-pemeliharaan-aplikasi-komponen-anggaran
 date: 2026-12-19T21:19:15.659+07:00
-author: Tim Grintexc
-category: Insight
+author: Tim Grintec
+category: transformation
 tags:
   - pemeliharaan aplikasi
   - anggaran TI
